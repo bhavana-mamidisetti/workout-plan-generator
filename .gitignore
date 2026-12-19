@@ -1,0 +1,10 @@
+# Secrets: never upload
+.streamlit/secrets.toml
+.env
+
+# Not part of the project
+.agents/
+.venv/
+__pycache__/
+.idea/
+.DS_Store
